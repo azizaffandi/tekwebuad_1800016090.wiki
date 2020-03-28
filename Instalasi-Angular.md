@@ -13,6 +13,8 @@ Langkah-langkah pengerjaan.
    ![6](https://user-images.githubusercontent.com/62317116/77820166-c794f700-7112-11ea-9cbe-b673b4601257.JPG)
 4. Setelah itu, membuat file baru dengan format .html yang disimpan di project yang sudah dibuat.
    ![7](https://user-images.githubusercontent.com/62317116/77820221-3a05d700-7113-11ea-8390-77e42ee78a70.JPG)
+5. Jika sudah, yaitu mengupload project yang sudah dibuat ke github dengan menggunakan gitbash.
+   
 
    
 
