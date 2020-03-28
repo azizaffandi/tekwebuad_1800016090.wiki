@@ -7,5 +7,5 @@ Langkah-langkah pengerjaan.
    new tekweb1800016090
    ![3](https://user-images.githubusercontent.com/62317116/77819991-9ff15f00-7111-11ea-94ac-7d882dd9f240.JPG)
 3. Setelah itu, mencoba menjalankan aplikasi dengan memasukan perintah cd tekweb1800016090, setelah itu ng serve --open
-   
+   ![image](https://user-images.githubusercontent.com/62317116/77820076-42a9dd80-7112-11ea-8027-61e408580e47.png)
    
