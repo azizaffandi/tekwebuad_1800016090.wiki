@@ -5,4 +5,7 @@ Langkah-langkah pengerjaan.
    ![2](https://user-images.githubusercontent.com/62317116/77819935-425d1280-7111-11ea-8110-4f016446e617.JPG)
 2. Selanjutnya, membuat project baru pada lokal komputer dengan nama tekweb1800016090, yaitu dengan memasukan perintah ng 
    new tekweb1800016090
+   ![3](https://user-images.githubusercontent.com/62317116/77819991-9ff15f00-7111-11ea-94ac-7d882dd9f240.JPG)
+3. Setelah itu, mencoba menjalankan aplikasi dengan memasukan perintah cd tekweb1800016090, setelah itu ng serve --open
+   
    
