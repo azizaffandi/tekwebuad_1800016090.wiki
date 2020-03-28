@@ -9,4 +9,5 @@ Langkah-langkah pengerjaan.
 3. Setelah itu, mencoba menjalankan aplikasi dengan memasukan perintah cd tekweb1800016090, setelah itu ng serve --open
   
    ![image](https://user-images.githubusercontent.com/62317116/77820076-42a9dd80-7112-11ea-8027-61e408580e47.png)
+   ![5](https://user-images.githubusercontent.com/62317116/77820131-8ac90000-7112-11ea-96b2-8b36d571ca9b.JPG)
    
