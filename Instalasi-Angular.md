@@ -11,6 +11,8 @@ Langkah-langkah pengerjaan.
    ![image](https://user-images.githubusercontent.com/62317116/77820076-42a9dd80-7112-11ea-8027-61e408580e47.png)
    ![5](https://user-images.githubusercontent.com/62317116/77820131-8ac90000-7112-11ea-96b2-8b36d571ca9b.JPG)
    ![6](https://user-images.githubusercontent.com/62317116/77820166-c794f700-7112-11ea-9cbe-b673b4601257.JPG)
-4. Setelah itu, membuat file baru dengan format .html yang disimpan di project yang sudah dibuat
+4. Setelah itu, membuat file baru dengan format .html yang disimpan di project yang sudah dibuat.
+   ![7](https://user-images.githubusercontent.com/62317116/77820221-3a05d700-7113-11ea-8390-77e42ee78a70.JPG)
+
    
 
