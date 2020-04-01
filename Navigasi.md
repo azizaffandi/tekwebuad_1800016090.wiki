@@ -1,0 +1,2 @@
+Langkah pengerjaan :
+1. 
