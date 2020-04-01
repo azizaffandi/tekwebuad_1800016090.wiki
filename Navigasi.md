@@ -13,6 +13,7 @@ Dibawah ini adalah salah satu cara membuatnya
 5. Kira-kira salah satu tampilannya seperti dibawah ini
 
 ![y](https://user-images.githubusercontent.com/62317116/78131829-e3b3d380-7445-11ea-89dd-9f3c770c0a20.JPG)
+
 6. Selanjutnya yaitu membuat navigasi untuk mengarahkan halaman baru ke halaman semula.
 ![i](https://user-images.githubusercontent.com/62317116/78131952-178ef900-7446-11ea-894d-310e14f355ff.JPG)
 
